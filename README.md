@@ -230,17 +230,8 @@ The four prompting techniques are compared based on their purpose, output format
 
 ### Conclusion
 
-Thus, ChatGPT and Microsoft Copilot were compared using four different prompting techniques. Their outputs were evaluated based on accuracy, relevance, clarity, completeness, and user-friendly communication.
-
-
-### Conclusion
-
 All four prompting techniques were successfully implemented using the customer support chatbot scenario. Each technique generated different types of responses based on the given instructions. These techniques help improve the clarity, relevance, and organization of AI-generated responses.
 
-
-
-### Result: 
-The various types of Prompts are executed successfully with generated the report.
 
 
 
