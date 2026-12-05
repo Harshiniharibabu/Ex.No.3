@@ -25,9 +25,14 @@ Definition:
 Straightforward prompting is a technique in which a direct and clear instruction is given to an AI tool to generate the required response.
 
 **Prompt:**
-``
+
+```
 Act as a customer support chatbot . A customer reports that their laptop is not turning on. Provide simple troubleshooting steps in a friendly and conversational tone.
-``
+```
+
+Expected Output:
+
+
 Chat GPT:Hello! I'm happy to help you with your laptop issue.
 
 Please try these steps:
@@ -57,10 +62,14 @@ Tabular format prompting instructs the AI tool to present information in a struc
 
 **Prompt**
 
-``
+```
 Act as a customer support chatbot. A customer reports that their laptop is overheating. Create a table showing four possible causes, simple checks, and suggested solutions. Use simple language and a friendly tone
-``
+```
+
+Expected Output:
+
 Chat GPT:
+
 | Possible Cause | Simple Check | Suggested Solution |
 |---|---|---|
 | Blocked air vents | Check whether air vents are covered. | Keep the vents clear. |
@@ -72,14 +81,147 @@ Chat GPT:
 
 Copilot:
 
-<img width="4032" height="1936" alt="image" src="https://github.com/user-attachments/assets/062cd349-ed3b-4a32-90db-65e8e1cf674e" />
+ Laptop Overheating - Troubleshooting Guide
+
+| Possible Cause | Simple Check | Suggested Solution |
+|---------------|-------------|-------------------|
+| Dust blocking air vents | Check if the vents look dusty or blocked | Clean the vents gently with compressed air |
+| Too many programs running | Laptop feels slow and the fan is very loud | Close unused apps and restart the laptop |
+| Using the laptop on soft surfaces | Check if the laptop is on a bed, pillow, or blanket | Place it on a hard, flat surface for better airflow |
+| Faulty or overworked cooling fan | Listen for unusual fan noise or no fan sound at all | Have the fan inspected or replaced by a technician |
 
 
-### Conclusion 
+Purpose: To organize customer problems, possible causes, and solutions in a clear and easy-to-understand table.
+
+###  Missing Word Prompting
+
+Definition
+Missing Word Prompting is a technique in which blanks are provided in a sentence, and the AI tool fills them with suitable words based on the given context.
+
+ 
+**Prompt**
+```
+Act as a customer support chatbot.
+
+Complete the following sentences related to customer support:
+
+1. If a laptop is not turning on, check the power ______.
+2. If a mobile phone is not charging, check the charging ______.
+3. Customers can track their orders using the ______ number.
+4. A damaged product can be reported to customer ______.
+```
+
+Expected Output:
+
+
+ChatGPT: 
+
+1. Connection
+2. Cable
+3. Tracking
+4. Support
 
 
 
-Result: The various types of Prompts are executed successfully with generated the report.
+Copilot:
+
+1.If a laptop is not turning on, check the power adapter.
+2.If a mobile phone is not charging, check the charging cable.
+3.Customers can track their orders using the tracking number.
+4.A damaged product can be reported to customer support.
+
+
+Purpose
+To help the AI tool identify suitable missing words and generate meaningful answers based on the given context.
+
+### Preceding Question Prompting
+
+Definition
+Preceding Question Prompting is a technique in which a related question is provided before the main question to give the AI tool context and guide it to generate a relevant response.
+
+**Prompt**
+```
+Act as a customer support chatbot.
+
+Why do customers need to track their orders? How does order tracking help customers know their delivery status?
+
+A customer asks, 'I ordered a laptop five days ago, but it has not been delivered yet. What should I do?'
+
+Provide a simple and friendly response with helpful instructions.
+```
+
+Expected Output:
+
+
+Chat Gpt:
+
+Order tracking helps customers know the current location and delivery status of their purchased products.
+
+
+Hello! Thank you for contacting .
+
+I understand that your laptop has not arrived yet. Don't worry!
+
+Please share your order ID so that we can check the delivery status and provide you with an update.
+
+Thank you for your patience!
+
+
+Copilot:
+
+Customers need to track their orders so they can see where their package is and when it is expected to arrive. Order tracking helps customers stay updated on the delivery status and know if there are any delays.
+
+Customer: "I ordered a laptop five days ago, but it has not been delivered yet. What should I do?"
+
+Support Response:
+
+Hello! 😊 I'm sorry to hear that your laptop has not arrived yet.
+
+Please check your order tracking number to view the latest delivery status. If the package shows a delay or there are no recent updates, contact customer support with your order number.
+
+We will review your order, check the shipment status, and help resolve the issue as quickly as possible. Thank you for your patience!
+
+
+### Purpose
+To provide context before the main question so that the AI tool generates relevant, meaningful, and helpful responses.
+
+
+
+### Comparison of Prompting Techniques
+
+The four prompting techniques are compared based on their purpose, output format, and usage in the customer support chatbot.
+
+| Prompting Technique | Purpose | Output Format | Application |
+|---|---|---|---|
+| Straightforward Prompting | Gives direct and clear instructions. | Simple text response | Provides troubleshooting steps. |
+| Tabular Format Prompting | Organizes information systematically. | Rows and columns | Displays customer problems and solutions. |
+| Missing Word Prompting | Fills blanks with suitable words. | Completed sentences | Identifies missing customer support information. |
+| Preceding Question Prompting | Provides context before the main question. | Context-based response | Answers customer queries effectively. |
+
+
+### Comparison of AI Tool Outputs
+
+| Prompting Technique | ChatGPT Output | Copilot Output |
+|---|---|---|
+| Straightforward Prompting | Generated detailed troubleshooting steps in a friendly tone. | Generated clear and simple troubleshooting instructions. |
+| Tabular Format Prompting | Presented possible causes, checks, and solutions in a structured table. | Generated an organized table with customer problems and solutions. |
+| Missing Word Prompting | Filled the missing words correctly based on the given context. | Completed the sentences with suitable words. |
+| Preceding Question Prompting | Generated a contextual and conversational customer support response. | Generated a relevant response based on the preceding questions. |
+
+
+### Conclusion
+
+Thus, ChatGPT and Microsoft Copilot were compared using four different prompting techniques. Their outputs were evaluated based on accuracy, relevance, clarity, completeness, and user-friendly communication.
+
+
+### Conclusion
+
+All four prompting techniques were successfully implemented using the customer support chatbot scenario. Each technique generated different types of responses based on the given instructions. These techniques help improve the clarity, relevance, and organization of AI-generated responses.
+
+
+
+### Result: 
+The various types of Prompts are executed successfully with generated the report.
 
 
 
