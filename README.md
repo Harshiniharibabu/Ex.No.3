@@ -24,11 +24,17 @@ Definition:
 
 Straightforward prompting is a technique in which a direct and clear instruction is given to an AI tool to generate the required response.
 
-**Prompt:**
+**Prompt**
 
+```text
+Act as a customer support chatbot for NovaStore.
+
+A customer reports that their laptop is not turning on.
+
+Provide simple troubleshooting steps in a friendly
+and conversational tone.
 ```
-Act as a customer support chatbot . A customer reports that their laptop is not turning on. Provide simple troubleshooting steps in a friendly and conversational tone.
-```
+
 
 Expected Output:
 
@@ -61,10 +67,17 @@ Definition:
 Tabular format prompting instructs the AI tool to present information in a structured table with rows and columns.
 
 **Prompt**
+```text
+Act as a customer support chatbot.
 
+A customer reports that their laptop is overheating.
+
+Create a table showing four possible causes,
+simple checks, and suggested solutions.
+
+Use simple language and a friendly tone.
 ```
-Act as a customer support chatbot. A customer reports that their laptop is overheating. Create a table showing four possible causes, simple checks, and suggested solutions. Use simple language and a friendly tone
-```
+
 
 Expected Output:
 
@@ -100,7 +113,8 @@ Missing Word Prompting is a technique in which blanks are provided in a sentence
 
  
 **Prompt**
-```
+
+```text
 Act as a customer support chatbot.
 
 Complete the following sentences related to customer support:
@@ -110,6 +124,7 @@ Complete the following sentences related to customer support:
 3. Customers can track their orders using the ______ number.
 4. A damaged product can be reported to customer ______.
 ```
+
 
 Expected Output:
 
@@ -140,15 +155,19 @@ Definition
 Preceding Question Prompting is a technique in which a related question is provided before the main question to give the AI tool context and guide it to generate a relevant response.
 
 **Prompt**
-```
+
+```text
 Act as a customer support chatbot.
 
-Why do customers need to track their orders? How does order tracking help customers know their delivery status?
+Why do customers need to track their orders?
+How does order tracking help customers know their delivery status?
 
-A customer asks, 'I ordered a laptop five days ago, but it has not been delivered yet. What should I do?'
+A customer asks,
+'I ordered a laptop five days ago, but it has not been delivered yet. What should I do?'
 
 Provide a simple and friendly response with helpful instructions.
 ```
+
 
 Expected Output:
 
